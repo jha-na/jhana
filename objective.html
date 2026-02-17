@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jhanna Joy V. Durias - Objective</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+            </div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="objective.html" class="active">Objective</a>
+                <a href="skills.html">Skills</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="container">
+            <div class="card">
+                <div class="card-header">
+                    <h2>Career Objective</h2>
+                </div>
+                
+                <div class="objective-content">
+                    "To obtain a position where I can use my skills and grow professionally while contributing to the success of the company."
+                </div>
+                
+            </div>
+        </div>
+    </main>
+
+    <div id="imageModal" class="modal" onclick="closeModal()">
+        <span class="close-modal" onclick="closeModal(event)">&times;</span>
+        <img class="modal-content" id="modalImage">
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-social">
+                    <a href="https://www.facebook.com/jhanna.villaceran" target="_blank" class="footer-social-link">
+                        <i class='bx bxl-facebook'></i>
+                    </a>
+                    <a href="mailto:Villacerandurias01@gmail.com" class="footer-social-link">
+                        <i class='bx bxl-gmail'></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function openModal() {
+            document.getElementById("imageModal").style.display = "block";
+            document.getElementById("modalImage").src = document.getElementById("profileImg").src;
+        }
+        
+        function closeModal(event) {
+            if(event) event.stopPropagation();
+            document.getElementById("imageModal").style.display = "none";
+        }
+    </script>
+</body>
+</html>
